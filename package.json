@@ -1,0 +1,12 @@
+{
+  "name": "framecut-server",
+  "version": "1.0.0",
+  "description": "FRAMECUT proxy server for Replicate API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
